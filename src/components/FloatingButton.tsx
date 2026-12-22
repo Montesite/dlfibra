@@ -16,7 +16,7 @@ const FloatingButton = () => {
         <div className="bg-white rounded-lg shadow-lg p-4 mb-4 animate-fadeIn">
           <div className="flex flex-col space-y-3">
             <a 
-              href="https://wa.me/551199999999?text=Olá,%20gostaria%20de%20mais%20informações" 
+              href="https://wa.me/551922277252?text=Olá,%20gostaria%20de%20mais%20informações" 
               target="_blank" 
               rel="noopener noreferrer"
               className="flex items-center text-gray-700 hover:text-scarlet-600 transition-colors"

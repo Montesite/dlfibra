@@ -16,7 +16,7 @@ const ContactSection = () => {
                   <Phone className="w-5 h-5 text-dlblue mt-1" />
                   <div className="ml-4">
                     <p className="font-semibold text-gray-800">Telefone/WhatsApp</p>
-                    <a href="tel:+5519222772522" className="text-gray-600 hover:text-dlblue">
+                    <a href="tel:+551922277252" className="text-gray-600 hover:text-dlblue">
                       (19)2227-7252
                     </a>
                   </div>

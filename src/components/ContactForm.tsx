@@ -54,7 +54,7 @@ const ContactForm = () => {
                   <p className="text-base md:text-lg text-gray-600">(19)2227-7252</p>
                   <p className="text-base md:text-lg text-gray-600 mb-2">Atendimento rápido para dúvidas e agendamentos</p>
                   <a 
-                    href="https://wa.me/5519222772522?text=Olá,%20gostaria%20de%20mais%20informações" 
+                    href="https://wa.me/551922277252?text=Olá,%20gostaria%20de%20mais%20informações" 
                     target="_blank" 
                     rel="noopener noreferrer"
                     className="button-primary inline-flex items-center justify-center w-full md:w-auto"
